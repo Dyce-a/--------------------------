@@ -1,0 +1,35 @@
+/* Scrollbar styles */
+.cart__content::-webkit-scrollbar,
+.chatbot__messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cart__content::-webkit-scrollbar-track,
+.chatbot__messages::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.cart__content::-webkit-scrollbar-thumb,
+.chatbot__messages::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 3px;
+}
+
+.cart__content::-webkit-scrollbar-thumb:hover,
+.chatbot__messages::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* Animation classes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
